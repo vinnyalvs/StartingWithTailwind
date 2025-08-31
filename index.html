@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tailwind</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vast+Shadow&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        azul: {
+                            claro: '#C5DFFF',
+                            escuro: '#061E3C',
+                            hover: '#1057B0'
+                        },
+                    },
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif'],
+                        titulo: ['Vast Shadow', 'cursive'],   
+                    },
+                    keyframes: {
+                        sino_kf: {
+                            '0%, 100%': {
+                                transform: 'rotate(-10deg)'
+                            },
+                            '50%': {
+                                transform: 'rotate(10deg)'
+                            }
+                        }
+                    },
+                    animation: {
+                        sino: 'sino_kf 0.31s ease-in-out infinite'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-azul-claro flex justify-center items-center h-screen px-6 drop-shadow-2xl ">
+  <div class="flex w-fit m-auto my-10 shadow-2xl">
+    <img class="h-44" src="https://img.freepik.com/free-photo/website-development-developer-working-program-codes-office-computer-program-programmer-workplace-programming-code-software-source-code_372999-389.jpg?w=1380" alt="codigo json">
+    <div class="p-10 flex flex-col bg-gradient-to-r from-pink-300 to-slate-400 justify-center h-44">
+      <p class="text-6xl font-black text-primary font-titulo">Vinicius</p>
+      <p class="text-4xl mb-4">Full-stack Developer</p>
+      <ul class="flex gap-3 mb-4">
+        <li><a class="hover:font-bold hover:text-primary" href="https://www.linkedin.com/in/vinnyalvs/" target="_blank">Linkedin</a></li>
+        <li><a class="hover:font-bold hover:text-primary" href="https://github.com/vinnyalvs" target="_blank">Github</a></li>
+      </ul>
+    </div>
+  </div>
+</body>
+
+</html>
